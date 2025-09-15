@@ -1,0 +1,78 @@
+In lesson 5, this should be the questions and answers:
+
+For numbers 1–2 refer to problem below:
+Due to Typhoon Rosing the bus slows down the regular trip rate which results to additional 2 hours in covering a 140-km distance to its regular time.
+
+1. Write a function that expresses the time t as a function of regular rate r in travelling.
+a. t(r) = 140/r
+b. t(r) = r/140
+c. t(r) = 140 + 2/r
+d. t(r) = r/140 + 2
+CORRECT ANSWER: A
+
+2. What function expresses the time as a function of rate during the typhoon?
+a. t(r) = 140/r + 2
+b. t(r) = r/140 + 2
+c. t(r) = 140 + 2/r
+d. t(r) = 140/r+2
+CORRECT ANSWER: A
+
+3. Which of the following is a rational function?
+a. f(x) = √5
+b. f(x) = (2x – 5)/(x – 1)
+c. x + 4 ≥ (x + 2)/(x – 1)
+d. (x – 8)/(4x) = 20
+CORRECT ANSWER: B
+
+4. How will you classify y = (x² – 16)/(x + 4)?
+a. Rational Equation
+b. Rational Inequality
+c. Rational Function
+d. Rational Expression
+CORRECT ANSWER: C
+
+5. What symbol must be placed in the blank to make the sentence rational equation:
+
+___ = (2x + 5)/8
+
+a. f(x)
+b. y
+c. ≤
+d. 3
+CORRECT ANSWER: D
+
+6. Which of the following is considered rational inequality?
+a. √5 ≤ 5
+b. y = (x + 15)/3
+c. 8 ≥ (2x + 15)/14
+d. x + 2 ≈ (x + 5)/4
+CORRECT ANSWER: C
+
+7. Which of the following is considered rational equation?
+a. 5x + 8
+b. (x² + 25)/(x + 5)
+c. 6 = (√3x + 1)/(x + 2)
+d. 3 = (4x + 1)/(2x + 2)
+CORRECT ANSWER: D
+
+8. In the equation: (2x + 3)/(2x + 2) = x + 8, what symbol must be replaced with 8 to make the equation rational function?
+a. y
+b. √5
+c. ≤
+d. 5x
+CORRECT ANSWER: A
+
+9. What symbol is present in the equation y = (√3x² + 3)/(2x + 2) for not considering it as rational function?
+a. y
+b. =
+c. 2x + 2
+d. √3x² + 3
+CORRECT ANSWER: D
+
+10. A delivery truck that will bring cargo will travel 80 kilometers. Which of the following expresses the velocity v as a function of travel time t in hours?
+a. v(t) = 80/t
+b. v(t) = t/80
+c. t(v) = 80/v
+d. t(v) = v/80
+CORRECT ANSWER: A
+

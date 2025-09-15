@@ -1,0 +1,73 @@
+In lesson 8, this should be the questions and answers:
+
+1. The abscissa of the point (–3, 5) is _______.
+a. 0
+b. –3
+c. 5
+d. 1
+CORRECT ANSWER: A
+
+2. Point A is in Quadrant III. The ordinate in this point is _______.
+a. both – and +
+b. negative (–)
+c. positive (+)
+d. zero
+CORRECT ANSWER: B
+
+3. The set of all possible input values (x) which produce a valid output (y) from function is called _______.
+a. algebra
+b. binomial
+c. domain
+d. range
+CORRECT ANSWER: C
+
+4. The Range in a rational function is also the ______ variable?
+a. constant
+b. dependent
+c. fixed
+d. independent
+CORRECT ANSWER: D
+
+5. In writing the domain/range of a rational function, the format (–∞, 1) U (1, ∞) is called a/an _______.
+a. enumeration
+b. roster form
+c. set-builder notation
+d. interval notation
+CORRECT ANSWER: C
+
+6. In a set of ordered pairs (–5, –4), (–5, 1), (–2, 3), (2, 1), (2, –4), the domain D = _______.
+a. {–5, –2, 2}
+b. {–4, 1, 3, 1, –4}
+c. {–5, –5, –2, 2, 2}
+d. {1, 2, 3, 4, 5}
+CORRECT ANSWER: A
+
+7. In a set of ordered pairs (-5,-4), (-5,1), (-2,3), (2,1), (2,-4), the range R = _______
+a. {-4,1,3}
+b. {-5,-5,-2,2,2}
+c. {-4,1,3,1,-4}
+d. {1,2,3,4,5}
+CORRECT ANSWER: B
+
+8. Some values for the Domain of the rational function f(x) = 6x² - 5 are -2, -1, 0, 1, and 2. Find the Range corresponding for each value. _______
+a. {91,19,-5,19,91}
+b. {-2,-1,0,1,2}
+c. {19,1,-5,1,19}
+d. {0,1,2,3,4}
+CORRECT ANSWER: A
+
+9. Some values for the Range of the rational function f(x) = (3x² - 5)/x are undefined, -2, and 10.75. Find the Domain corresponding to each value. _______
+a. {0,-1,-4}
+b. {1,2,3}
+c. {-2,-1,0}
+d. {0, 1, 4}
+CORRECT ANSWER: D
+
+10. Find the domain and range of the function f(x) = 6x - 4. D _______ R _______
+a. D {x ∈ R | x ≠ -4} R {y ∈ R | y ≠ 6}
+b. D {x|x ∈ R} R {y|y ∈ R}
+c. D {x ∈ R | x ≠ 0} R {y ∈ R | y ≠ 0}
+d. D {x|x ∈ N} R {y|y ∈ N}
+CORRECT ANSWER: B
+
+

@@ -1,0 +1,80 @@
+In lesson 6, this should be the questions and answers:
+
+1. It is an equation containing at least one fraction whose numerator and denominator are polynomials.
+a. rational function
+b. rational equation
+c. rational inequality
+d. irrational equation
+CORRECT ANSWER: B
+
+2. The usual technique to eliminate denominator in solving a rational equation is to multiply both sides of the equation by its _______________.
+a. inverse factor
+b. greatest common factor
+c. least common denominator
+d. greatest common denominator
+CORRECT ANSWER: C
+
+3. An inequality which involves one or more rational expressions is called _______________.
+a. rational function
+b. rational equation
+c. rational inequality
+d. irrational equation
+CORRECT ANSWER: C
+
+4. You can only use cross multiplication in solving rational equation if and only if you have one fraction equal to one fraction, that is, if the fractions are _____________________.
+a. negative
+b. positive
+c. inequal
+d. proportional
+CORRECT ANSWER: D
+
+5. If the test value makes the inequality ______________________, then the entire interval is not a solution to the inequality.
+a. true
+b. false
+c. proportional
+d. reciprocal
+CORRECT ANSWER: B
+
+For items 6–7: Refer to the rational equation below.
+
+5 / (2x – 4) + 2 / (x + 3) = 3 / (x – 2)
+
+6. To solve the equation, we multiply both sides by
+a. x – 2
+b. x + 3
+c. (x + 2)(x – 3)
+d. (x – 2)(x + 3)
+CORRECT ANSWER: D
+
+7. Which of the following will be the solution to the given rational equation?
+a. 11/3
+b. 3/11
+c. –11/3
+d. –3/11
+CORRECT ANSWER: A
+
+For items 8–10: Refer to the rational inequality below.
+
+(x + 12) / (x + 2) ≤ 2
+
+8. What are the critical values in the given rational inequality?
+a. x = –2 and 8
+b. x = –2 and –8
+c. x = –2 and 12
+d. x = –2 and –12
+CORRECT ANSWER: A
+
+9. Which of the critical value or values is/are included as endpoints of the intervals?
+a. –2
+b. 2
+c. –8
+d. 8
+CORRECT ANSWER: D
+
+10. Which of the following is the solution in the given inequality?
+a. (–∞, –2) U (8, ∞)
+b. (–∞, –2] U [8, ∞)
+c. (–∞, –2) U [8, ∞)
+d. (–∞, –2) U [–8, ∞)
+CORRECT ANSWER: C
+

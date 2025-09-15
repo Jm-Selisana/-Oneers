@@ -1,0 +1,74 @@
+In lesson 9, this should be the questions and answers:
+
+1. Which of the following is the set of all values that f(x) take?
+a. Range
+b. Intercept
+c. Domain
+d. Zeroes
+CORRECT ANSWER: A
+
+2. What is the y-intercept of f(x) = (x - 3) / (x + 3)?
+a. 0
+b. -1
+c. -3
+d. -5
+CORRECT ANSWER: B
+
+3. What is the x-intercept of f(x) = (x - 1) / x ?
+a. x = -1
+b. x = 0
+c. x = 1
+d. All real numbers
+CORRECT ANSWER: C
+
+4. Complete the sentence:
+The x-intercept of a rational function is also ________ of the graph of the function.
+a. asymptote
+b. range
+c. zero
+d. domain
+CORRECT ANSWER: C
+
+5. Which of the following are the points of intersection of the graph and the axes?
+a. Range
+b. Intercept
+c. Domain
+d. Zeroes
+CORRECT ANSWER: B
+
+6. What is the domain of f(x) = 3 / x ?
+a. D = {x | x = 1}
+b. D = {x | x = 0}
+c. D = {x | x ≠ 1}
+d. D = {x | x ≠ 0}
+CORRECT ANSWER: D
+
+7. Which of the following is not a true statement?
+a. A rational function is a quotient of functions.
+b. Asymptotes are a common characteristic of rational functions.
+c. An asymptote is a line that a graph approaches but does not touch.
+d. Domain and Range of rational functions are always equal
+CORRECT ANSWER: D
+
+8. If the degree of the leading coefficient of the numerator is less than the degree of the leading coefficient of the denominator of a rational function, which of the following statements has to be true?
+a. The graph has no asymptote
+b. The graph of the function has slant asymptote
+c. The graph of the function has a horizontal asymptote
+d. None of the above
+CORRECT ANSWER: C
+
+9. What is the zero of f(x) = (x + 5) / (3x^2) ?
+a. x = 5
+b. x = 0
+c. x = -3
+d. x = -5
+CORRECT ANSWER: D
+
+10. What is the horizontal asymptote of f(x) = (3x + 1) / (x - 5) ?
+a. y = 5
+b. y = 3
+c. y = 1
+d. y = 0
+CORRECT ANSWER: B
+
+

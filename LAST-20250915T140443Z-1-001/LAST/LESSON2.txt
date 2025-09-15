@@ -1,0 +1,72 @@
+In lesson 2, this should be the questions and answers:
+
+1. The following are notations for composite functions EXCEPT,
+a. h(p(x))
+b. f(x)g(x)
+c. (s ∘ t)(x)
+d. f(g(x))
+CORRECT ANSWER: B
+
+2. Find h(3) + d(2) if h(x) = x - 1 and d(x) = 7x + 3
+a. 2
+b. 5
+c. 14
+d. 19
+CORRECT ANSWER: D
+
+3. t(x) = -x² + 7x + 1 and r(x) = 5x² - 2x + 8, find (t - r)(2).
+a. 18
+b. -18
+c. -13
+d. 13
+CORRECT ANSWER: C
+
+4. f(x) = 4x + 2 and g(x) = 3x - 1, find (f - g)(4).  
+a. 0
+b. -9
+c. 7
+d. -8
+CORRECT ANSWER: C
+
+5. If g(x) = x - 4 and f(x) = x + 5 Find f(x) ∘ g(x) 
+a. x² + x + 20
+b. x² - x + 20
+c. x² - x - 20
+d. x² + x - 20
+CORRECT ANSWER: D
+
+6. Given h(n) = (n + 6)/(n - 4) and p(k) = (n + 6)/(n² + 4n - 32). Find h/p (k).  
+a. 1/(n + 8)
+b. n - 8
+c. 1/(n - 8)
+d. n + 8
+CORRECT ANSWER: D
+
+  7. If f(x) = 18x² and t(x) = 8x, find f/t (x).  
+a. 9x/4
+b. 4x/9
+c. 4/9x
+d. 9/4x
+CORRECT ANSWER: A
+
+8. When f(x) = 3x - 5 and g(x) = 2x² - 5, find f(g(x)).  
+a. x² + 2x + 3
+b. 6x² - 20
+c. 6x² + 20
+d. 2x² + 6
+CORRECT ANSWER: B
+
+9. r(x) = x + 5 and q(x) = 2x² - 5, Find q(r(-2))  
+a. 8
+b. -8
+c. 13
+d. -13
+CORRECT ANSWER: C
+
+10. Let f(x) = 3x + 8 and g(x) = x - 2. Find f(g(x)).  
+a. 2x + 3
+b. 2x - 3
+c. 4x + 1
+d. 3x + 2
+CORRECT ANSWER: D
+

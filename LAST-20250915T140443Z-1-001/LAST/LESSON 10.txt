@@ -1,0 +1,76 @@
+In lesson 10, this should be the questions and answers:
+
+1. Gov. Suarez bought 1000 units of television to be given to disabled persons in Quezon province. If the province has chosen x disabled persons, write the function which represents the relationship of the allotted unit of television per disabled person (y-variable) versus the total number of disabled persons.
+
+a. y = 1000 / x
+b. y = x / 1000
+c. y = 1000x
+d. y = x / (1000 + x)
+CORRECT ANSWER: A
+
+2. Aling Nena cuts a rectangular cloth with a perimeter of 150 meters. Write the function which represents the width (y) of the cloth as a function of the length (x).
+
+a. y = 150 / x
+b. y = x / 150
+c. y = 150 / (x + 1)
+d. y = 75 – x
+CORRECT ANSWER: D
+
+3. Maryjoy can bake a cake in 2 hours. Clarissa can do it in 4 hours. How long will it take them to bake a cake if they joined together?
+
+a. 2 hours
+b. 1 1/3 hours
+c. 1 1/6 hours
+d. 5/3 hours
+CORRECT ANSWER: B
+
+4. James and Tony play billiard every weekend. So far, James has won 8 out of 14 matches. How many matches will James have to win in a row to improve his winning percentage to 80%?
+
+a. 16
+b. 15
+c. 14
+d. 12
+CORRECT ANSWER: A
+
+5. In a jar, there are 10 blue marbles and 15 red marbles. A buyer wants to buy a jar of blue marbles and red marbles with the ratio greater than or equal to 4:5 respectively. How many blue marbles must be added in the jar in order to sell the marbles?
+a. 8
+b. 6
+c. at least 1
+d. at least 2
+CORRECT ANSWER: D
+
+6. Nerissa was given 2 hours to walk for her morning exercise. She plans to walk 5 kilometers at an average speed of 3 kilometers per hour. How many kilometers more does she need to walk to spend at most 2 hours?
+a. less than or equal 2 kilometers
+b. greater than or equal 2 kilometers
+c. exactly 3 kilometers
+d. less than or equal to 1 kilometer
+CORRECT ANSWER: D
+
+7. Nimby works as a vendor. He earns a daily wage of 100 pesos and an additional 5 pesos for every 2 pieces of mangoes sold. If x represents the number of mangoes sold, write the function for his daily earning (y) as a function of the number of mangoes sold (x).
+a. y = 100 / x
+b. y = 100 + 5(x/2)
+c. y = 100 + 5(2/x)
+d. y = 1500 / 2x
+CORRECT ANSWER: C
+
+8. Using the problem in number 7, if Nimby sold 20 mangoes in a day, how much money did he earn for that day?
+a. 120 pesos
+b. 150 pesos
+c. 200 pesos
+d. 130 pesos
+CORRECT ANSWER: B
+
+9. A boy traveled by train which moved at the speed of 30 mph. He then boarded a bus that moved at the speed of 40 mph and reached his destination. The entire distance covered was 100 miles and the entire duration of the journey was 3 hours. Find the distance he traveled by bus.
+a. 50 miles
+b. 40 miles
+c. 60 miles
+d. 20 miles
+CORRECT ANSWER: B
+
+10. Sterling Silver is 92.5% pure silver. How many grams of Sterling Silver must be mixed to a 90% Silver alloy to obtain a 500g of a 91% Silver alloy? 
+a. 200 grams
+b. 400 grams
+c. 300 grams
+d. 100 grams
+CORRECT ANSWER: A
+

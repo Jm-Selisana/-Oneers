@@ -1,0 +1,72 @@
+In lesson 11, this should be the questions and answers:
+
+1. It is a rule that produces a correspondence between the elements of two sets: D (domain) and R (range), such that to each element in D there corresponds one and only one element in R.
+a. Function
+b. Relation
+c. Set
+d. Subset
+CORRECT ANSWER: A
+
+2. It is a graph of function that can also be used to determine whether a function is 
+one-to-one using the _____________.
+a. vertical line test
+b. horizontal line test
+c. t-test
+d. z-test
+CORRECT ANSWER: B
+
+3. It is a method of testing if the graph represents a function by determining whether a vertical line intersects the graph no more than once.
+a. vertical line test
+b. horizontal line test
+c. t-test
+d. z-test
+CORRECT ANSWER: A
+
+4. Which of the following does not represent one-to-one function?
+a. Thumbmark of a person. 
+b. GSIS number to a person. 
+c. Grocery item bar code.
+d. Cellphone number
+CORRECT ANSWER: C
+
+5. Which type of relation wherein every element in the domain is paired with exactly one element in the range?
+a. Function
+b. Asymptote
+c. Inverse
+d. Composite
+CORRECT ANSWER: A
+
+6. Which of the following relationships DOES NOT indicate a one-to-one function?
+a. A tricycle and its plate number
+b. Chemical symbol to its chemical element  
+c. Parents and their children
+d. Husband and wife
+CORRECT ANSWER: C
+
+7. Which of the following represents a one-to-one function?
+a. Teacher to students
+b. Student to their LRN 
+c. Mother to her children
+d. Students to teacher
+CORRECT ANSWER: B
+
+8. The input values make up the ________, and the output values make up the _______. 
+a. Domain, horizontal line test 
+b. Range, horizontal line test 
+c. domain, range
+d. range, domain
+CORRECT ANSWER: C
+
+9. Is the area of a circle a function of its radius? Which of the following statements proves that the area of a circle a function of its radius.
+a. A circle of radius r has a unique area measure given by A = πr², so for any input r, there is only one output, A.
+b. If the function is one-to-one, the output value, the area, must correspond to a unique input value, the radius.
+c. Any area measure A is given by the formula A = πr². Because areas and radii are positive numbers, there is exactly one solution: √(A/π).
+d. All of the choices.
+CORRECT ANSWER: D
+
+10. Which of the following statements represents one-to-one-function?
+a. One person has one passport.
+b. A car model is made by one company.
+c. A house building prototype belongs to one company.
+d. A shampoo to your hair
+CORRECT ANSWER: D

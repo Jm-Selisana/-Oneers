@@ -1,0 +1,78 @@
+In lesson 4, this should be the questions and answers:
+
+For numbers 1 - 5 use the problem below:
+Emmanuel decided to put up a candy shop that sells a dairy chocolate that cost ₱135.00 per pack. The cost of making the chocolate is ₱90.00 and the operating expense is ₱4,500.00
+
+1. Which of the following pertains to the profit function?
+a. P(x) = 45x – 4,500
+b. P(x) = 225x – 4,500
+c. P(x) = 45x + 4,500
+d. P(x) = 225x + 4,500
+CORRECT ANSWER: A
+
+2. How many packs of dairy chocolate must be sold to break even?
+a. 50
+b. 100
+c. 150
+d. 200
+CORRECT ANSWER: B
+
+3. Which value of x will make Emmanuel’s candy shop suffer loss for selling packs of chocolates?
+a. x > 100
+b. x ≤ 100
+c. x < 100
+d. x ≥ 100
+CORRECT ANSWER: C
+
+4. How many chocolate bars must be sold if Emmanuel wanted to earn a profit of ₱6,750.00?
+a. 100
+b. 150
+c. 250
+d. 350
+CORRECT ANSWER: C
+
+5. How much is the gain if Emmanuel sold 350 packs of chocolates?
+a. ₱6,750.00
+b. ₱9,750.00
+c. ₱11,250.00
+d. ₱15,250.00
+CORRECT ANSWER: C
+
+For numbers 6 - 10 use the problem below
+Mariel wanted to avail a cellphone plan that offers a monthly fee of ₱2,500.00. It includes 240 minutes of call and charges ₱7.50 for each additional minute of usage.
+
+6. Which of the following pertains to the monthly cost function?
+a. C(x) = 2,500 – 1800x
+b. C(x) = 2,500 + 1800x
+c. C(x) = 700 + 7.50x
+d. C(x) = 700 – 7.50x
+CORRECT ANSWER: C
+
+7. What value of x will not require any additional charge in her monthly bill?
+a. x > 240
+b. x < 240
+c. x ≥ 240
+d. x ≤ 240
+CORRECT ANSWER: D
+
+8. How many additional minutes of call did she make, if she paid ₱2,800.00 in her monthly bill?
+a. 20 minutes
+b. 40 minutes
+c. 60 minutes
+d. 80 minutes
+CORRECT ANSWER: B
+
+9. How much is her monthly cost incurred if she made an additional usage of 20 minutes of call?
+a. ₱2,500.00
+b. ₱2,600.00
+c. ₱2,650.00
+d. ₱3,350.00
+CORRECT ANSWER: C
+
+10. How much will she need to pay from using a total of 350 minutes of call in one month?
+a. ₱950.00
+b. ₱2,610.00
+c. ₱3,325.00
+d. ₱4,325.00
+CORRECT ANSWER: C
+

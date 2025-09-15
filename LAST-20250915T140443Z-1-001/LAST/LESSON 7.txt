@@ -1,0 +1,90 @@
+In lesson 7, this should be the questions and answers:
+
+1. It is in the form of f(x) = p(x)/q(x) where p(x) and q(x) are polynomial functions and q(x) is not equal to zero.
+a. Rational Equality
+b. Rational Inequality
+c. Rational Function
+d. None of these
+CORRECT ANSWER: D
+
+For questions 2 and 3, refer to this situation.
+
+Martha has won 19 out of 28 tennis matches this season.
+
+2. Which equation models suggest how many more games she needs to win to average 75% wins over losses?
+a. 19 / 28+x = 0.75
+b. 19+x / 28+x = 0.75
+c. 19 / 28+x = 75
+d. 19+x / 18+x = 75
+CORRECT ANSWER: A
+
+3. In order to get a college tennis scholarship, Martha needs to bring her winning average to 80%. What is the number of matches she needs to win given that she already won 19 out of 28?
+a. 3
+b. 4
+c. 17
+d. 22
+CORRECT ANSWER: C
+
+For questions 4–6, refer to this situation.
+
+Joel is working on his chemistry project and he has 300mL of 12% acid solution.
+
+4. If he needed to decrease the acidity of the solution, which of the following is correct function that would show the new acidity of the solution given x mL of water added?
+a. f(x) = 36 / 300+x
+b. f(x) = 30.6 / 300+x
+c. f(x) = 30.2 / 300+x
+d. f(x) = 0.12 / 300+x
+CORRECT ANSWER: B
+
+5. When is the graph of the function undefined in a certain value of x?
+a. When the value of the numerator is zero.  
+b. When the value of the denominator is zero.   
+c. When the value of the function is zero.  
+d. None of the above.
+CORRECT ANSWER: B
+
+6. In a Bread and Pastry class, a certain recipe calls for 3 kgs of sugar for every 6 kgs of flour. If 60 kgs of this sweet must be prepared, how much sugar is required? Which equation satisfies the problem?
+
+a. x = (60+3) / (6(3))
+b. x = (6(3)) / (60+3)
+c. x = (60(3)) / (6+3)
+d. x = (6+3) / (60(3))
+CORRECT ANSWER: C
+
+7. How many kilograms of sugar is needed for 90 kilograms of sweets?
+a. 20
+b. 25
+c. 30
+d. 35
+CORRECT ANSWER: C
+
+For questions number 8 and 9, refer to the problem below.
+
+In a business math class, Teacher Alex assigned his students a business project. For the business to be established, a certain establishment needs to pay for a semestral fee (5 months) of ₱50.00 pesos and a weekly tax of ₱10.00 which the proceeds will go to their Christmas Party expenses.
+
+8. What is the average amount collected per group in his class? Formulate an equation for this.
+a. f(x) = (50 - 10x) / x
+b. f(x) = 50 / (50 + 10x)
+c. f(x) = (50 + 10x) / x
+d. f(x) = x / (50 - 10x)
+CORRECT ANSWER: D
+
+9. How much will be collected in each group for a period of 13 weeks?
+a. ₱170.00
+b. ₱180.00
+c. ₱190.00
+d. ₱200.00
+CORRECT ANSWER: B
+
+10. Evaluate the limit of the function
+
+f(x) = (x² - 9) / (x - 3) as x approaches 3.
+
+a. 5
+b. 5/6
+c. 6
+d. 6/5
+CORRECT ANSWER: C
+
+
+

@@ -1,0 +1,74 @@
+in lesson 1, this should be the questions and answers:
+
+1. Which of the following is not true about function?
+a. Function is composed of two quantities where one depends on the other.
+b. One-to-one correspondence is a function.
+c. Many-to-one correspondence is a function.
+d. One-to-many correspondence is a function.
+CORRECT ANSWER: D
+
+2. In a relation, what do you call the y values or the output?
+a. Piecewise
+b. Range
+c. Domain
+d. Independent
+CORRECT ANSWER: B
+
+FOR QUESTION NUMBER 3-4, SEE THE IMAGE
+CORRECT ANSWER FOR 3 IS A
+CORRECT ANSWER FOR 4 IS C
+
+5. Which of the following relations is/are function/s?
+a. x = {(-1,2), (-3,4), (-1,7), (5,1)}
+b. g = {(-3,2), (3,1), (-3,2), (5,7)}
+c. h = {(6,1), (-2,3), (2, 6), (7, 2)}`
+d. y = {(2,3), (3,2), (-2,3), (3, -2)}
+CORRECT ANSWER: C
+
+6. Which of the following relations is/are function/s?
+a. the rule which assigns to each person the name of his brother
+b. the rule which assigns the name of teachers you have
+c. the rule which assigns a pen and the color of its ink
+d. the rule which assigns each person a surname 
+CORRECT ANSWER: D
+
+7. A person can encode 1000 words in every hour of typing job. Which of the following expresses the total words W as a function of the number n of hours that the person can encode?
+a. W(n) = 1000 + n
+b. W(n) = 1000/n (make this fraction)
+c. W(n) = 1000n
+d. W(n) = 1000 − n
+CORRECT ANSWER: C
+
+8. Judy is earning ₱300.00 per day for cleaning the house of Mrs. Perez and additional ₱25.00 for an hour of taking care Mrs. Perez’s child. Express the total salary (S) of Judy including the time (h) spent for taking care the child.
+a. S(ℎ) = 300 + 25ℎ
+b. S(ℎ) = 300 − 25ℎ
+c. S(ℎ) = 300(25ℎ)
+d. S(ℎ) = 300/25ℎ (make this fraction)
+CORRECT ANSWER: A
+
+9. Which of the following functions define the volume of a cube?
+a. V = 3s, where s is the length of the edge
+b.   = s^3(cube), where s is the length of the edge
+c.   = 2s^3(cube), where s is the length of the edge
+d.   = s/3 (make this fraction), where s is the length of the edge
+CORRECT ANSWER: B
+
+10. Eighty meters of fencing is available to enclose the rectangular garden of Mang Gustin. Give a function A that can represent the area that can be enclosed in terms of x.
+a. A(x) = 40x − x^2
+b. A(x) = 80x − x^2
+c. A(x) = 40x^2 − x
+d. A(x) = 80x^2 − x
+CORRECT ANSWER: A
+
+
+
+
+
+
+
+
+
+
+
+
+

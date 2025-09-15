@@ -1,0 +1,72 @@
+In lesson 12, this should be the questions and answers:
+
+1. Which relates to “inverse”?
+a. redo
+b. opposite
+c. delete
+d. interchange
+CORRECT ANSWER: D
+
+2. What is the inverse of f(x) = x + 36?
+a. f⁻¹(x) = x/36
+b. f⁻¹(x) = 36x
+c. f⁻¹(x) = x - 36
+d. f⁻¹(x) = -x - 36
+CORRECT ANSWER: C
+
+3. What is the inverse of f(x) = x/25?
+a. f⁻¹(x) = x + 25
+b. f⁻¹(x) = 25x
+c. f⁻¹(x) = x - 25
+d. f⁻¹(x) = -25x
+CORRECT ANSWER: B
+
+4. What is the inverse of f(x) = -3x?
+a. f⁻¹(x) = x + 3
+b. f⁻¹(x) = -x/3
+c. f⁻¹(x) = x - 3
+d. f⁻¹(x) = x/3
+CORRECT ANSWER: B
+
+5. What is the inverse of f(x) = x - 10?
+a. f⁻¹(x) = 10 + x
+b. f⁻¹(x) = -x/10
+c. f⁻¹(x) = -10x
+d. f⁻¹(x) = -(x - 10)
+CORRECT ANSWER: A
+
+6. Which characterizes an inverse function?
+a. Given that it is f⁻¹(x), its domain and range are the same as the domain and range of f(x).
+b. It is denoted by y = f⁻¹(x).
+c. Its inverse is one-to-one or many-to-one.
+d. It is one-to-one or many-to-one.
+CORRECT ANSWER: B
+
+7. What is the mathematical symbol for inverse of f(x)?
+a. 1/f(x)
+b. f(x)⁻¹
+c. f′(x)
+d. f⁻¹(x)
+CORRECT ANSWER: D
+
+8. What is the inverse of f(x) = -2x - 8?
+a. f(x) = 8x + 2
+b. f(x) = 2x + 8
+c. f(x) = (x + 2)/8
+d. f(x) = (x + 8)/-2
+CORRECT ANSWER: D
+
+9. What is the inverse of f(x) = b⁵ + 2?
+a. f(x) = 2b - 5
+b. f(x) = 5b + 2
+c. f(x) = ⁵√(b - 2)
+d. f(x) = ⁵√b - 2
+CORRECT ANSWER: C
+
+10. Which is a property of an inverse function?
+a. The inverse of f⁻¹(x) is f(x).
+b. f⁻¹(f(x)) = x for all negative x in the domain of f.
+c. f⁻¹(f⁻¹(x)) = x for all x in the domain of f⁻¹.
+d. f(f⁻¹(x)) = x for all positive x in the domain of f⁻¹.
+CORRECT ANSWER: A
+
